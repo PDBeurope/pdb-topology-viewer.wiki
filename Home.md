@@ -12,7 +12,7 @@ There are bunch of Helper Methods (APIs) available to control the plugin functio
 Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-topology-viewer/wiki/3.-Helper-Methods) for details and examples
 
 ## Working Example
-* [PDB Topology Viewer Plugin demo - Basic](https://embed.plnkr.co/94cvLGMhuGhc6092OyiM/)
-* [PDB Topology Viewer plugin demo - Helper functions](https://embed.plnkr.co/wPqv77XyojXIOrpWokaz/)
-* [PDB Topology Viewer web-component demo - Basic](https://embed.plnkr.co/QHwyhrajvVr9tuPfkgzA/)
-* [PDB Topology Viewer web-component demo - Helper functions](https://embed.plnkr.co/nZnoreVvUI7wl2CJTxBZ/)
+* [PDB Topology Viewer Plugin demo - Basic](https://embed.plnkr.co/plunk/ulQcdGzCuSVlqhge)
+* [PDB Topology Viewer plugin demo - Helper functions](https://embed.plnkr.co/plunk/iAiQi8TodtJydnob)
+* [PDB Topology Viewer web-component demo - Basic](https://embed.plnkr.co/plunk/5uBWtMzgaThxaOfj)
+* [PDB Topology Viewer web-component demo - Helper functions](https://embed.plnkr.co/plunk/h0bDVBKUVLvACcER)
