@@ -1,0 +1,18 @@
+# PDB Topology Viewer
+
+**PDB Topology Viewer is available as a JS plugin and as a Web-compenent (custom HTML Element)**
+
+## Setup
+Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
+* [PDB Topology Viewer as JS plugin](https://github.com/PDBeurope/pdb-topology-viewer/wiki/PDB-Topology-Viewer-as-JS-plugin)
+* [PDB Topology Viewer as Web component](https://github.com/PDBeurope/pdb-topology-viewer/wiki/PDB-Topology-Viewer-as-Web-component)
+
+## Helper Methods
+There are bunch of Helper Methods (APIs) available to control the plugin functionality programatically.<br>
+Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-topology-viewer/wiki/Helper-Methods) for details and examples
+
+## Working Example
+* [PDB Topology Viewer Plugin demo - Basic](https://embed.plnkr.co/94cvLGMhuGhc6092OyiM/)
+* [PDB Topology Viewer plugin demo - Helper functions](https://embed.plnkr.co/wPqv77XyojXIOrpWokaz/)
+* [PDB Topology Viewer web-component demo - Basic](https://embed.plnkr.co/QHwyhrajvVr9tuPfkgzA/)
+* [PDB Topology Viewer web-component demo - Helper functions](https://embed.plnkr.co/nZnoreVvUI7wl2CJTxBZ/)
