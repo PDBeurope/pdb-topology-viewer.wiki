@@ -30,7 +30,7 @@
     //Get element from HTML/Template to place the viewer 
     var viewerContainer = document.getElementById('myViewer');
 
-    //Call render method to display the 3D view
+    //Call render method to display the 2D view
     viewerInstance.render(viewerContainer, options);
 </script>
 ```
